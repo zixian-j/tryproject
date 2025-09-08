@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Challenge 2 Animations</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-animation-component@^5.1.2/dist/aframe-animation-component.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <a-plane position="0 0 -4" rotation="-90 0 0" width="10" height="10" color="#7BC8A4"></a-plane>
+      <a-box position="-2 1 -4" color="#4CC3D9"
+             animation__hover="property: position; dur: 2000; loop: true; dir: alternate; to: -2 2 -4"></a-box>
+      <a-box position="0 1 -4" color="#EF2D5E"
+             animation__spin="property: rotation; dur: 6000; loop: true; to: 0 360 0"
+             animation__color="property: color; type: color; dur: 2000; loop: true; dir: alternate; to: #FFD700"></a-box>
+      <a-box position="2 1 -4" color="#FFC65D" opacity="1"
+             animation__scale="property: scale; dur: 1500; loop: true; dir: alternate; to: 2 2 2"
+             animation__fade="property: opacity; dur: 1500; loop: true; dir: alternate; to: 0.3"></a-box>
+    </a-scene>
+  </body>
+</html>
